@@ -171,6 +171,11 @@ The dashboard work focuses on:
 
 An interactive year filter allows users to explore data for selected years.
 
+### Dashboard Preview
+
+![Ghana National Data Platform Dashboard](docs/images/ghana_dashboard.png)
+
+
 ## 12. Repository Structure
 
 ```text
