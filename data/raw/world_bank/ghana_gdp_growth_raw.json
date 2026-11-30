@@ -1,0 +1,1068 @@
+[
+    {
+        "page": 1,
+        "pages": 1,
+        "per_page": 100,
+        "total": 66,
+        "sourceid": "2",
+        "lastupdated": "2026-11-11"
+    },
+    [
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2025",
+            "value": 5.95441714756899,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2024",
+            "value": 5.84746854280382,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2023",
+            "value": 3.14009100080186,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2022",
+            "value": 3.80484978178042,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2021",
+            "value": 5.07646643533542,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2020",
+            "value": 0.513941670628171,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2019",
+            "value": 6.5077747939152,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2018",
+            "value": 6.20007768127284,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2017",
+            "value": 8.12889488100956,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2016",
+            "value": 3.37346574966936,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2015",
+            "value": 2.12075933817334,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2014",
+            "value": 2.85624016330883,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2013",
+            "value": 7.31252501678145,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2012",
+            "value": 9.2927894063005,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2011",
+            "value": 14.0471235803149,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2010",
+            "value": 7.89971194051621,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2009",
+            "value": 4.84448705175076,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2008",
+            "value": 9.14979893831817,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2007",
+            "value": 4.34681910440079,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2006",
+            "value": 6.39991260618034,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2005",
+            "value": 5.90000381855104,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2004",
+            "value": 5.59999999077445,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2003",
+            "value": 5.200000133101,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2002",
+            "value": 4.49999955900331,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2001",
+            "value": 4.00000012807919,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "2000",
+            "value": 3.70000008164408,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1999",
+            "value": 4.39999682545296,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1998",
+            "value": 4.70039078427911,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1997",
+            "value": 4.19635744019571,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1996",
+            "value": 4.60246115564627,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1995",
+            "value": 4.11241897162861,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1994",
+            "value": 3.29999973947747,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1993",
+            "value": 4.85000055379412,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1992",
+            "value": 3.87941908037517,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1991",
+            "value": 5.28182639834429,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1990",
+            "value": 3.32881788321653,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1989",
+            "value": 5.08587270013842,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1988",
+            "value": 5.62816876359457,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1987",
+            "value": 4.79489887940781,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1986",
+            "value": 5.19916067974877,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1985",
+            "value": 5.09161727201138,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1984",
+            "value": 8.64756945671597,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1983",
+            "value": -4.56373750458945,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1982",
+            "value": -6.92365041055389,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1981",
+            "value": -3.50306694696705,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1980",
+            "value": 0.471695943172108,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1979",
+            "value": -2.51494141959301,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1978",
+            "value": 8.47593560232171,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1977",
+            "value": 2.27410724169957,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1976",
+            "value": -3.53018280627536,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1975",
+            "value": -12.4316290214597,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1974",
+            "value": 6.85251683220585,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1973",
+            "value": 2.8845841948016,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1972",
+            "value": -2.48765540214929,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1971",
+            "value": 5.2161245570606,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1970",
+            "value": 9.72347258708628,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1969",
+            "value": 6.00617496624768,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1968",
+            "value": 0.368860328659636,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1967",
+            "value": 3.07536405007809,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1966",
+            "value": -4.25829036972007,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1965",
+            "value": 1.36899886970954,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1964",
+            "value": 2.20932750184639,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1963",
+            "value": 4.40597419943647,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1962",
+            "value": 4.10915860625774,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1961",
+            "value": 3.42967401462874,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        },
+        {
+            "indicator": {
+                "id": "NY.GDP.MKTP.KD.ZG",
+                "value": "GDP growth (annual %)"
+            },
+            "country": {
+                "id": "GH",
+                "value": "Ghana"
+            },
+            "countryiso3code": "GHA",
+            "date": "1960",
+            "value": null,
+            "unit": "",
+            "obs_status": "",
+            "decimal": 1
+        }
+    ]
+]

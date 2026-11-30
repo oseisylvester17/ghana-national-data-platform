@@ -1,0 +1,46 @@
+
+version: 2
+
+models:
+  - name: stg_population
+    description: "Staging model for Ghana's total population data."
+
+    columns:
+      - name: country_code
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['GHA']
+
+      - name: year
+        data_tests:
+          - not_null
+
+      - name: population
+        data_tests:
+          - not_null
+
+  - name: stg_gdp_growth
+    description: "Staging model for Ghana's annual GDP growth data."
+
+    columns:
+      - name: country_code
+        data_tests:
+          - not_null
+
+      - name: year
+        data_tests:
+          - not_null
+
+  - name: stg_school_enrolment
+    description: "Staging model for Ghana's gross primary school enrolment data."
+
+    columns:
+      - name: country_code
+        data_tests:
+          - not_null
+
+      - name: year
+        data_tests:
+          - not_null

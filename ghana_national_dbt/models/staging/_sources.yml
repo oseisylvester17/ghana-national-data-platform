@@ -1,0 +1,17 @@
+
+version: 2
+
+sources:
+  - name: ghana_warehouse
+    schema: staging
+    description: "Raw socioeconomic datasets loaded from the World Bank into PostgreSQL staging tables."
+
+    tables:
+      - name: population
+        description: "Ghana's annual total population."
+
+      - name: gdp_growth
+        description: "Ghana's annual GDP growth rate in percentage."
+
+      - name: school_enrolment
+        description: "Ghana's gross primary school enrolment percentage."
