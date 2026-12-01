@@ -265,6 +265,44 @@ python orchestration/flows/ghana_data_pipeline.py
 
 This executes the extraction, database loading, dbt transformation and testing tasks through Prefect.
 
+
+
+### Starting Metabase with Docker Compose
+
+Docker and Docker Compose must be installed before starting Metabase.
+
+The project uses Docker Compose to manage the Metabase application.
+
+The existing Metabase Docker volume must be available:
+
+`metabase-practice_metabase_data`
+
+Start Metabase:
+
+```bash
+docker compose up -d
+```
+
+Check the container:
+
+```bash
+docker compose ps
+```
+
+Open Metabase:
+
+http://localhost:3000
+
+Stop Metabase:
+
+```bash
+docker compose stop
+```
+
+**Note:** PostgreSQL runs separately on the Ubuntu host. The Docker configuration does not containerise PostgreSQL or the complete data pipeline.
+
+
+
 ## 14. Current Project Status
 
 Completed implementation:
