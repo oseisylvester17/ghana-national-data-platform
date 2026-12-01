@@ -1,0 +1,21 @@
+
+name: metabase-practice
+
+services:
+  metabase:
+    image: metabase/metabase:latest
+    container_name: metabase
+    ports:
+      - "3000:3000"
+    environment:
+      MB_JETTY_PORT: 3000
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - metabase_data:/metabase-data
+    restart: unless-stopped
+
+volumes:
+  metabase_data:
+    external: true
+    name: metabase-practice_metabase_data
